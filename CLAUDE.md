@@ -1,6 +1,6 @@
 # Wonderwood — project instructions
 
-Read `intent.md` as the product vision. Follow it and preserve the separation of curriculum, teaching, learning evidence, game mechanics, animation, voice and safety. This is a private home-learning app for a young child, not a generic AI dashboard.
+Read `docs/intent.md` as the product vision. Follow it and preserve the separation of curriculum, teaching, learning evidence, game mechanics, animation, voice and safety. This is a private home-learning app for a young child, not a generic AI dashboard.
 
 ## Working order
 
